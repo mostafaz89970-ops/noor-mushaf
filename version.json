@@ -1,0 +1,12 @@
+{
+  "version": "1.5.0",
+  "versionCode": 21,
+  "otaWebVersion": 21,
+  "minApkVersionCode": 20,
+  "notes": "إضافة صفحة «أدعيتي» لإضافة وحفظ أدعيتك الخاصة أوفلاين مع عدّاد تكرار وتصنيفات وبحث ومفضلة",
+  "apkUrl": "https://noor-mushaf-g3p5jnt64q-ew.a.run.app/NoorAlMushaf_v2.apk",
+  "downloadUrl": "https://noor-mushaf-g3p5jnt64q-ew.a.run.app/download",
+  "otaFiles": [
+    "index.html"
+  ]
+}

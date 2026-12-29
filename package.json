@@ -1,0 +1,12 @@
+{
+  "name": "noor-mushaf",
+  "version": "1.5.0",
+  "description": "تطبيق نور المصحف والأذكار — صدقة جارية | إعداد م. مصطفى المغربي",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
